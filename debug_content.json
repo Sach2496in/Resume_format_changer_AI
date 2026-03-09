@@ -1,0 +1,136 @@
+{
+  "personal_info": {
+    "name": "Sachin Venkanna Torgal",
+    "role": "Graduate Apprentice Trainee",
+    "email": "yogeshtorgal24@gmail.com",
+    "phone": "+91 8762104772",
+    "location": "Bangalore, India",
+    "linkedin": "",
+    "github": "",
+    "website": ""
+  },
+  "sections": [
+    {
+      "title": "Profile Summary",
+      "type": "summary",
+      "content": {
+        "text": "To enhance my working capacities, professional skills, and business efficiencies and to serve my organization in the best possible way with sheer determination and commitment."
+      }
+    },
+    {
+      "title": "Technical Skills",
+      "type": "skills",
+      "content": {
+        "items": [
+          "Knowledge of SDLC Concepts.",
+          "Knowledge of STLC Concepts.",
+          "Knowledge of Black Box Testing, White Box Testing, and Grey Box Testing.",
+          "Knowledge of Special Type of Testing.",
+          "Knowledge in writing Test Scenarios and Test cases.",
+          "Knowledge of Variables, Methods, and Constructors.",
+          "Knowledge of Static and Non-Static.",
+          "Knowledge of Oops Concepts.",
+          "Knowledge of Method-Overloading, and Method-Overriding.",
+          "Knowledge of DBMS and R-DBMS Concepts.",
+          "Knowledge of Data Query Language.",
+          "Hands-on Experience in writing Queries.",
+          "Certified with mechanical design software such as",
+          "AUTOCAD MECHANICAL",
+          "CATIA V5 R20",
+          "SOLIDWORKS",
+          "MICROSOFT OFFICE"
+        ]
+      }
+    },
+    {
+      "title": "Project Details",
+      "type": "projects",
+      "content": {
+        "entries": [
+          {
+            "heading": "DESIGN AND FABRICATION OF COMPOSTING MACHINE",
+            "subheading": "",
+            "duration": "5 month",
+            "location": "",
+            "description": "",
+            "bullets": [],
+            "metadata": {
+              "Project": "DESIGN AND FABRICATION OF COMPOSTING MACHINE",
+              "Technology": "",
+              "Duration": "5 month",
+              "Description": "The machine that converts wet waste to compost can be used as manure for agriculture purposes. The compost is created within 24 hrs."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "title": "Certifications",
+      "type": "certifications",
+      "content": {
+        "items": [
+          "Certified with mechanical design software such as ( 26/08/19 to 28/11/19)"
+        ]
+      }
+    },
+    {
+      "title": "Experience / Industrial Exposure",
+      "type": "experience",
+      "content": {
+        "entries": [
+          {
+            "heading": "Graduate Apprentice Trainee",
+            "subheading": "Bharat Electronics Limited (BEL)",
+            "duration": "March 2021 to March 2022",
+            "location": "",
+            "description": "",
+            "bullets": [],
+            "metadata": {
+              "Department": "Development & Engineering (Missile System)"
+            }
+          },
+          {
+            "heading": "Internship at Bharat Earth Movers Limited (BEML)",
+            "subheading": "",
+            "duration": "",
+            "location": "",
+            "description": "",
+            "bullets": []
+          }
+        ]
+      }
+    },
+    {
+      "title": "Education",
+      "type": "education",
+      "content": {
+        "entries": [
+          {
+            "heading": "Mechanical Engineering",
+            "subheading": "Sambhram Institute of Technology, Bangalore",
+            "duration": "2019",
+            "location": "Bangalore-560097",
+            "description": "7.8 cgpa",
+            "bullets": []
+          },
+          {
+            "heading": "Pre-university (PCMB)",
+            "subheading": "Prerana PU College, Hubli",
+            "duration": "2015",
+            "location": "Hubli-580023",
+            "description": "75%",
+            "bullets": []
+          },
+          {
+            "heading": "SSLC",
+            "subheading": "St. Michael's High School, Hubli",
+            "duration": "2013",
+            "location": "Hubli-580023",
+            "description": "85%",
+            "bullets": []
+          }
+        ]
+      }
+    }
+  ]
+}
